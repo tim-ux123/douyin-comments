@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#07070c">
-  <meta name="description" content="一个类似抖音评论区的互动网页，支持发表评论、回复、展开全部评论、搜索、删除和点赞。">
-  <title>夜航电台 · 抖音风格评论区</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230d0d15'/%3E%3Cpath d='M27 44V15l24-5v29' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cellipse cx='21' cy='44' rx='7' ry='5.5' fill='%23fe2c55'/%3E%3Cellipse cx='45' cy='39' rx='7' ry='5.5' fill='%2325f4ee'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#ffe8f4">
+  <meta name="description" content="粉蓝二次元玻璃风的抖音评论区网页：校园日常 Vlog 手机界面，支持播放视频、发表评论、回复、展开全部、搜索、删除、点赞、表情回应和贴纸配图。">
+  <title>放学别走 · 校园日常 Vlog 评论区</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff6aa9'/%3E%3Cstop offset='1' stop-color='%2359baff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpath d='M27 44V15l24-5v29' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cellipse cx='21' cy='44' rx='7' ry='5.5' fill='%23fff'/%3E%3Cellipse cx='45' cy='39' rx='7' ry='5.5' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -48,6 +48,18 @@
       <circle cx="9" cy="10" r=".9" fill="currentColor" stroke="none"/>
       <circle cx="15" cy="10" r=".9" fill="currentColor" stroke="none"/>
     </symbol>
+    <symbol id="i-smile-plus" viewBox="0 0 24 24">
+      <circle cx="11" cy="13" r="7.6"/>
+      <path d="M7.7 15a3.7 3.7 0 0 0 6.6 0"/>
+      <circle cx="8.6" cy="11.2" r=".8" fill="currentColor" stroke="none"/>
+      <circle cx="13.4" cy="11.2" r=".8" fill="currentColor" stroke="none"/>
+      <path d="M19.5 4v5M17 6.5h5"/>
+    </symbol>
+    <symbol id="i-image" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="16" rx="3.5"/>
+      <circle cx="8.5" cy="9.5" r="1.5" fill="currentColor" stroke="none"/>
+      <path d="m4 17.5 4.6-4.6 3.8 3.8 2.8-2.8L20 18.8"/>
+    </symbol>
     <symbol id="i-x" viewBox="0 0 24 24">
       <path d="M6 6l12 12M18 6 6 18"/>
     </symbol>
@@ -79,273 +91,319 @@
       <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/>
       <path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/>
     </symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 24 24">
-      <path d="M12 19V5M5 12l7-7 7 7"/>
+    <symbol id="i-play" viewBox="0 0 24 24">
+      <path d="M8 5.2v13.6a1 1 0 0 0 1.52.85l10.8-6.8a1 1 0 0 0 0-1.7L9.52 4.35A1 1 0 0 0 8 5.2Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-volume-on" viewBox="0 0 24 24">
+      <path d="M4 9.5v5h3.5L13 19V5L7.5 9.5H4Z"/>
+      <path d="M16.5 9a4.5 4.5 0 0 1 0 6"/>
+      <path d="M19 6.5a8 8 0 0 1 0 11"/>
+    </symbol>
+    <symbol id="i-volume-off" viewBox="0 0 24 24">
+      <path d="M4 9.5v5h3.5L13 19V5L7.5 9.5H4Z"/>
+      <path d="m16.5 9.5 5 5M21.5 9.5l-5 5"/>
+    </symbol>
+    <symbol id="i-signal" viewBox="0 0 24 24">
+      <path d="M4 18v-3M9.3 18v-6M14.6 18V8M20 18V5" stroke-width="2.6"/>
+    </symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24">
+      <path d="M3 9.3a13 13 0 0 1 18 0M6.5 12.8a8 8 0 0 1 11 0M10 16.3a3 3 0 0 1 4 0"/>
+      <circle cx="12" cy="19.3" r="1.1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24">
+      <rect x="2.5" y="8" width="17" height="9" rx="2.8"/>
+      <path d="M21.6 11v3" stroke-width="2.6"/>
+      <rect x="5" y="10.5" width="11.5" height="4" rx="1" fill="currentColor" stroke="none"/>
     </symbol>
   </svg>
 
-  <!-- 氛围背景 -->
-  <div class="ambient" aria-hidden="true"></div>
+  <!-- 粉蓝背景装饰 -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob-pink"></span>
+    <span class="blob blob-blue"></span>
+    <span class="blob blob-peach"></span>
+    <span class="blob blob-lilac"></span>
+    <span class="cloud cloud-a"></span>
+    <span class="cloud cloud-b"></span>
+    <span class="cloud cloud-c"></span>
+    <span class="petal petal-1"></span>
+    <span class="petal petal-2"></span>
+    <span class="petal petal-3"></span>
+    <span class="petal petal-4"></span>
+    <span class="petal petal-5"></span>
+    <span class="petal petal-6"></span>
+    <span class="twinkle twinkle-1"></span>
+    <span class="twinkle twinkle-2"></span>
+    <span class="twinkle twinkle-3"></span>
+    <span class="twinkle twinkle-4"></span>
+    <span class="twinkle twinkle-5"></span>
+    <span class="bg-ring"></span>
+  </div>
 
   <div class="page">
-    <header class="site-head">
-      <a class="brand" href="#" aria-label="抖音评论区首页">
-        <span class="brand-mark" aria-hidden="true">
-          <svg class="icon"><use href="#i-note"></use></svg>
-        </span>
-        <span class="brand-text">
-          <strong>抖音评论区</strong>
-          <em>DOUYIN COMMENTS</em>
-        </span>
-      </a>
-      <div class="head-meta" aria-label="本地演示，数据自动保存在浏览器中">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span>本地演示</span>
-        <span class="meta-sep" aria-hidden="true">·</span>
-        <span>数据自动保存</span>
-      </div>
-    </header>
-
-    <main class="app-shell">
-      <!-- 视频预览区 -->
-      <section class="video-card" aria-label="短视频预览：夜航电台">
-        <div class="video-scene" aria-hidden="true">
-          <div class="stars"></div>
-          <div class="moon-orbit"></div>
-          <div class="moon"></div>
-          <div class="shooting-star"></div>
-          <div class="cloud cloud-1"></div>
-          <div class="cloud cloud-2"></div>
-          <div class="cloud cloud-3"></div>
-
-          <div class="city city-back">
-            <span class="bld" style="--w:11%; --h:62%; --c1:#2b235c; --c2:#1b173c; --lit:rgba(255,166,196,.34)"></span>
-            <span class="bld has-antenna" style="--w:8%; --h:82%; --c1:#332867; --c2:#201a45; --lit:rgba(151,240,255,.32)"></span>
-            <span class="bld" style="--w:13%; --h:70%; --c1:#2d245f; --c2:#1c1840; --lit:rgba(255,214,150,.3)"></span>
-            <span class="bld" style="--w:9%; --h:94%; --c1:#3a2c70; --c2:#231c4b; --lit:rgba(255,166,196,.36)"></span>
-            <span class="bld has-antenna" style="--w:12%; --h:74%; --c1:#302665; --c2:#1d1842; --lit:rgba(151,240,255,.3)"></span>
-            <span class="bld" style="--w:10%; --h:86%; --c1:#392c6d; --c2:#241d4d; --lit:rgba(255,206,150,.3)"></span>
-            <span class="bld" style="--w:13%; --h:66%; --c1:#2d245e; --c2:#1c1840; --lit:rgba(255,166,196,.34)"></span>
-            <span class="bld" style="--w:9%; --h:78%; --c1:#362a69; --c2:#211b48; --lit:rgba(151,240,255,.3)"></span>
-            <span class="bld" style="--w:15%; --h:56%; --c1:#2b235a; --c2:#1a163a; --lit:rgba(255,166,196,.32)"></span>
-          </div>
-
-          <div class="city city-front">
-            <span class="bld" style="--w:14%; --h:60%; --c1:#171331; --c2:#0b091b; --lit:rgba(255,131,176,.7)"></span>
-            <span class="bld has-antenna" style="--w:10%; --h:84%; --c1:#1b1639; --c2:#0d0a1f; --lit:rgba(91,232,238,.68)"></span>
-            <span class="bld" style="--w:15%; --h:52%; --c1:#16122e; --c2:#0a0819; --lit:rgba(255,208,138,.7)"></span>
-            <span class="bld" style="--w:11%; --h:74%; --c1:#1d173c; --c2:#0e0b21; --lit:rgba(255,131,176,.7)"></span>
-            <span class="bld" style="--w:16%; --h:46%; --c1:#15112c; --c2:#090816; --lit:rgba(91,232,238,.62)"></span>
-            <span class="bld has-antenna" style="--w:12%; --h:68%; --c1:#1a1538; --c2:#0c0a1e; --lit:rgba(255,208,138,.66)"></span>
-            <span class="bld" style="--w:10%; --h:56%; --c1:#17122f; --c2:#0a0819; --lit:rgba(255,131,176,.68)"></span>
-          </div>
-
-          <div class="rooftop">
-            <svg class="rooftop-girl" viewBox="0 0 300 280" role="presentation">
-              <defs>
-                <linearGradient id="gHair" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#472a78"/>
-                  <stop offset="1" stop-color="#191033"/>
-                </linearGradient>
-                <linearGradient id="gHoodie" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#332664"/>
-                  <stop offset="1" stop-color="#171130"/>
-                </linearGradient>
-                <linearGradient id="gLedge" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#25f4ee" stop-opacity=".95"/>
-                  <stop offset=".55" stop-color="#fe2c55" stop-opacity=".95"/>
-                  <stop offset="1" stop-color="#fe2c55" stop-opacity="0"/>
-                </linearGradient>
-                <radialGradient id="gGlow" cx=".5" cy=".5" r=".5">
-                  <stop offset="0" stop-color="#fe2c55" stop-opacity=".42"/>
-                  <stop offset="1" stop-color="#fe2c55" stop-opacity="0"/>
-                </radialGradient>
-              </defs>
-
-              <ellipse cx="140" cy="150" rx="132" ry="82" fill="url(#gGlow)" opacity=".6"/>
-
-              <!-- 屋顶边缘 -->
-              <rect x="18" y="244" width="264" height="36" rx="5" fill="#070612"/>
-              <rect x="18" y="243" width="264" height="3.2" rx="1.6" fill="url(#gLedge)"/>
-              <rect x="36" y="252" width="120" height="2" rx="1" fill="rgba(255,255,255,.08)"/>
-
-              <!-- 小猫 -->
-              <g transform="translate(220 176)">
-                <path d="M52 56 C71 56 73 35 61 28 C67 39 61 45 48 45" fill="none" stroke="#0c0a1d" stroke-width="8" stroke-linecap="round"/>
-                <path d="M16 68 C16 44 30 30 42 30 C56 30 64 46 62 68 Z" fill="#0d0b1f"/>
-                <circle cx="34" cy="24" r="18" fill="#0d0b1f"/>
-                <path d="M19 15 18 -2 32 8 Z" fill="#0d0b1f"/>
-                <path d="M49 15 52 -2 39 8 Z" fill="#0d0b1f"/>
-                <path d="M22 12 22 4 28 9 Z" fill="#ff759e" opacity=".65"/>
-                <path d="M46 12 48 4 42 9 Z" fill="#ff759e" opacity=".65"/>
-                <path d="M50 12 C58 18 62 27 63 38" fill="none" stroke="rgba(255,122,162,.6)" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="28" cy="24" r="2.1" fill="#25f4ee"/>
-                <circle cx="41" cy="24" r="2.1" fill="#25f4ee"/>
-                <path d="M32.6 29.5h3.2l-1.6 1.7Z" fill="#ff8fb1"/>
-              </g>
-
-              <!-- 女孩：背影与耳机 -->
-              <path d="M86 112 C72 144 66 190 80 230 C94 246 132 246 148 228 C158 194 156 144 142 110 Z" fill="url(#gHair)"/>
-              <path d="M136 226 196 188 208 244" fill="none" stroke="#110e28" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M124 228 190 182 200 244" fill="none" stroke="#1b153a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M131 214 184 177" fill="none" stroke="rgba(37,244,238,.55)" stroke-width="2.2" stroke-linecap="round"/>
-              <path d="M200 198 205 234" fill="none" stroke="rgba(37,244,238,.32)" stroke-width="2" stroke-linecap="round"/>
-              <rect x="183" y="236" width="35" height="13" rx="6.5" fill="#f3eeff"/>
-              <path d="M188 249h25" stroke="#25f4ee" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
-
-              <path d="M98 168 C106 148 140 148 154 170 C164 190 158 218 150 240 L102 246 C92 224 88 190 98 168 Z" fill="url(#gHoodie)"/>
-              <path d="M108 158 C118 174 140 176 150 160" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="3" stroke-linecap="round"/>
-              <path d="M104 237H148" stroke="rgba(255,255,255,.1)" stroke-width="4" stroke-linecap="round"/>
-
-              <path d="M122 180 C142 176 168 178 190 181" fill="none" stroke="#302460" stroke-width="19" stroke-linecap="round"/>
-              <path d="M181 178 189 179" fill="none" stroke="#ff6d96" stroke-width="19" stroke-linecap="round"/>
-              <circle cx="196" cy="182" r="8" fill="#ffd4c8"/>
-
-              <ellipse cx="122" cy="126" rx="28" ry="31" fill="#ffd8cc"/>
-              <circle cx="101" cy="132" r="6" fill="#ffc4b7"/>
-              <path d="M92 128 C86 98 108 82 130 86 C150 90 156 108 150 134 C146 118 136 108 124 104 C112 118 102 126 94 142 Z" fill="url(#gHair)"/>
-              <path d="M94 120 C86 148 84 182 94 212 C102 196 106 162 108 136 Z" fill="url(#gHair)"/>
-              <path d="M140 92 C152 102 154 116 150 132" fill="none" stroke="rgba(255,122,162,.68)" stroke-width="2.2" stroke-linecap="round"/>
-              <ellipse cx="138" cy="139" rx="6" ry="3" fill="#ff8fa8" opacity=".6"/>
-              <path d="M134 127q4 -2.4 7 0" fill="none" stroke="#3a2140" stroke-width="2" stroke-linecap="round"/>
-
-              <path d="M98 124 C98 92 144 86 152 116" fill="none" stroke="#25f4ee" stroke-width="5" stroke-linecap="round"/>
-              <rect x="139" y="111" width="17" height="27" rx="8.5" fill="#fe2c55"/>
-              <rect x="143.5" y="116" width="4" height="17" rx="2" fill="rgba(255,255,255,.38)"/>
-            </svg>
-          </div>
-        </div>
-
-        <div class="video-top">
-          <span class="top-tab">关注</span>
-          <span class="top-tab is-active">推荐</span>
-          <span class="spacer"></span>
-          <button class="video-icon-btn" id="videoSearchBtn" type="button" aria-label="搜索评论">
-            <svg class="icon"><use href="#i-search"></use></svg>
-          </button>
-        </div>
-
-        <div class="video-caption">
-          <div class="caption-user">
-            <span class="at">@夜航电台</span>
-            <span class="dot">·</span>
-            <span class="caption-time">2 小时前</span>
-          </div>
-          <p class="caption-text">凌晨两点的城市，依然有人为你亮着灯。</p>
-          <p class="caption-tags"><span>#深夜电台</span><span>#城市夜景</span><span>#治愈系</span></p>
-          <div class="music-ticker" aria-hidden="true">
+    <!-- 左侧文案区 -->
+    <section class="hero" aria-label="页面介绍">
+      <header class="hero-top">
+        <a class="brand" href="#" aria-label="抖音评论区首页">
+          <span class="brand-mark" aria-hidden="true">
             <svg class="icon"><use href="#i-note"></use></svg>
-            <div class="ticker-window">
-              <div class="ticker-track">
-                <span>晚风与霓虹 - 夜航电台</span>
-                <span>晚风与霓虹 - 夜航电台</span>
-              </div>
+          </span>
+          <span class="brand-text">
+            <strong>抖音评论区</strong>
+            <em>校园日常 Vlog · 课程作业</em>
+          </span>
+        </a>
+        <div class="hero-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>本地演示 · 数据自动保存</span>
+        </div>
+      </header>
+
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          DOUYIN COMMENTS · CAMPUS VLOG
+        </div>
+        <h1>放学别走，<br><span class="grad">去评论区吹吹晚风。</span></h1>
+        <p class="hero-desc">一条粉蓝气质的校园日常 Vlog，一间用毛玻璃搭起来的评论区。六项功能全部在线，点开右边手机就能玩。</p>
+      </div>
+
+      <div class="feature-grid" aria-label="六项核心功能">
+        <div class="feature-card">
+          <span class="feature-icon fi-pink"><svg class="icon"><use href="#i-comment"></use></svg></span>
+          <div class="feature-text">
+            <strong>添加主评论</strong>
+            <span>说点什么，立刻上墙</span>
+          </div>
+          <em>01</em>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon fi-blue"><svg class="icon"><use href="#i-reply"></use></svg></span>
+          <div class="feature-text">
+            <strong>添加回复</strong>
+            <span>楼中楼也安排上</span>
+          </div>
+          <em>02</em>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon fi-lilac"><svg class="icon"><use href="#i-list"></use></svg></span>
+          <div class="feature-text">
+            <strong>显示所有评论</strong>
+            <span>一键展开全部回复</span>
+          </div>
+          <em>03</em>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon fi-sky"><svg class="icon"><use href="#i-search"></use></svg></span>
+          <div class="feature-text">
+            <strong>查找评论</strong>
+            <span>关键词实时高亮</span>
+          </div>
+          <em>04</em>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon fi-peach"><svg class="icon"><use href="#i-trash"></use></svg></span>
+          <div class="feature-text">
+            <strong>删除评论</strong>
+            <span>二次确认还能撤销</span>
+          </div>
+          <em>05</em>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon fi-rose"><svg class="icon"><use href="#i-heart"></use></svg></span>
+          <div class="feature-text">
+            <strong>点赞评论</strong>
+            <span>双击视频还会冒爱心</span>
+          </div>
+          <em>06</em>
+        </div>
+      </div>
+
+      <div class="hero-tip">
+        <span class="tip-pulse" aria-hidden="true"></span>
+        <span>点视频播放 · 双击视频比心 · 点评论面板顶部横条可收起</span>
+      </div>
+
+      <footer class="hero-foot">
+        <span>今日份校园碎片</span>
+        <i aria-hidden="true"></i>
+        <span>粉蓝玻璃风 · 手机 / 桌面都能玩</span>
+      </footer>
+    </section>
+
+    <!-- 右侧手机预览 -->
+    <section class="phone-wrap" aria-label="抖音手机预览">
+      <div class="phone-badge badge-top" aria-hidden="true">
+        <svg class="icon"><use href="#i-heart"></use></svg>
+        今日份晚霞已送达
+      </div>
+      <div class="phone-badge badge-bottom" aria-hidden="true">
+        <svg class="icon"><use href="#i-heart"></use></svg>
+        双击视频比心
+      </div>
+
+      <div class="phone" id="phone">
+        <div class="phone-screen">
+          <video class="campus-video" id="campusVideo" src="assets/campus-vlog.mp4" poster="assets/campus-poster.jpg" muted autoplay loop playsinline preload="auto" aria-label="校园日常 Vlog：放学后的操场"></video>
+          <div class="video-fallback" aria-hidden="true"></div>
+          <div class="video-shade" aria-hidden="true"></div>
+
+          <div class="status-bar" aria-hidden="true">
+            <span class="status-time">17:20</span>
+            <span class="status-icons">
+              <svg class="icon"><use href="#i-signal"></use></svg>
+              <svg class="icon"><use href="#i-wifi"></use></svg>
+              <svg class="icon"><use href="#i-battery"></use></svg>
+            </span>
+          </div>
+
+          <div class="video-top">
+            <span class="top-tab">关注</span>
+            <span class="top-tab is-active">推荐</span>
+            <span class="spacer"></span>
+            <button class="glass-round" id="muteBtn" type="button" aria-label="打开声音" title="打开声音">
+              <svg class="icon icon-vol-off"><use href="#i-volume-off"></use></svg>
+              <svg class="icon icon-vol-on"><use href="#i-volume-on"></use></svg>
+            </button>
+            <button class="glass-round" id="videoSearchBtn" type="button" aria-label="搜索评论" title="搜索评论">
+              <svg class="icon"><use href="#i-search"></use></svg>
+            </button>
+          </div>
+
+          <button class="video-play-btn" id="videoPlayBtn" type="button" aria-label="播放视频">
+            <svg class="icon"><use href="#i-play"></use></svg>
+          </button>
+
+          <div class="video-caption" id="videoCaption">
+            <div class="caption-user">
+              <span class="at">@小满同学</span>
+              <span class="dot">·</span>
+              <span class="caption-time">2 小时前</span>
             </div>
-          </div>
-        </div>
-
-        <div class="action-rail">
-          <div class="rail-avatar-wrap">
-            <img class="rail-avatar" id="railAvatar" alt="夜航电台的头像">
-            <button class="follow-btn" id="followBtn" type="button" aria-label="关注作者" aria-pressed="false" title="关注作者">
-              <svg class="icon icon-plus"><use href="#i-plus"></use></svg>
-              <svg class="icon icon-check"><use href="#i-check"></use></svg>
-            </button>
-          </div>
-          <button class="rail-btn" id="videoLikeBtn" type="button" aria-label="点赞视频" aria-pressed="false">
-            <span class="rail-icon-wrap"><svg class="icon"><use href="#i-heart"></use></svg></span>
-            <span class="rail-count">2.8万</span>
-          </button>
-          <button class="rail-btn" id="railCommentBtn" type="button" aria-label="打开评论输入框">
-            <span class="rail-icon-wrap"><svg class="icon"><use href="#i-comment"></use></svg></span>
-            <span class="rail-count" id="railCommentCount">0</span>
-          </button>
-          <button class="rail-btn" data-rail="fav" id="videoFavBtn" type="button" aria-label="收藏视频" aria-pressed="false">
-            <span class="rail-icon-wrap"><svg class="icon"><use href="#i-star"></use></svg></span>
-            <span class="rail-count" id="videoFavCount">6421</span>
-          </button>
-          <button class="rail-btn" data-rail="share" id="videoShareBtn" type="button" aria-label="分享视频">
-            <span class="rail-icon-wrap"><svg class="icon"><use href="#i-share"></use></svg></span>
-            <span class="rail-count">分享</span>
-          </button>
-          <div class="music-disc" aria-hidden="true">
-            <div class="music-disc-inner"><svg class="icon"><use href="#i-note"></use></svg></div>
-          </div>
-        </div>
-
-        <div class="video-progress" aria-hidden="true"><span></span></div>
-      </section>
-
-      <!-- 评论面板 -->
-      <section class="comment-panel" aria-label="评论区">
-        <header class="panel-head">
-          <div class="head-titles">
-            <div class="title-line">
-              <h1>评论</h1>
-              <span class="title-count" id="totalCount">0</span>
-            </div>
-            <p class="head-sub" id="headSub">正在加载评论…</p>
-          </div>
-          <button class="show-all-btn" id="showAllBtn" type="button" aria-pressed="false">
-            <svg class="icon"><use href="#i-list"></use></svg>
-            <span id="showAllLabel">显示所有评论</span>
-          </button>
-        </header>
-
-        <div class="search-row">
-          <label class="search-box" id="searchBox" for="searchInput">
-            <svg class="icon"><use href="#i-search"></use></svg>
-            <input id="searchInput" type="search" placeholder="搜索评论、用户…" autocomplete="off" spellcheck="false" aria-label="搜索评论或用户">
-            <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索" hidden>
-              <svg class="icon"><use href="#i-x"></use></svg>
-            </button>
-            <kbd class="search-kbd" aria-hidden="true">/</kbd>
-          </label>
-        </div>
-
-        <div class="list-toolbar">
-          <div class="sort-tabs" role="group" aria-label="评论排序">
-            <button class="sort-tab is-active" type="button" aria-pressed="true" data-sort="hot">最热</button>
-            <button class="sort-tab" type="button" aria-pressed="false" data-sort="new">最新</button>
-          </div>
-          <span class="result-hint" id="resultHint" aria-live="polite"></span>
-        </div>
-
-        <div class="comment-scroll" id="commentScroll">
-          <div class="comment-list" id="commentList"></div>
-        </div>
-
-        <footer class="composer" id="composer">
-          <div class="reply-banner" id="replyBanner" hidden>
-            <span class="reply-banner-text">正在回复 <strong id="replyTargetName"></strong></span>
-            <button class="icon-btn" id="cancelReplyBtn" type="button" aria-label="取消回复">
-              <svg class="icon"><use href="#i-x"></use></svg>
-            </button>
+            <p class="caption-text">放学后的操场，晚霞把教学楼染成了粉色。</p>
+            <p class="caption-tags"><span>#校园日常</span><span>#晚霞</span><span>#青春碎片</span></p>
           </div>
 
-          <div class="emoji-panel" id="emojiPanel" hidden aria-label="选择表情"></div>
-
-          <div class="composer-main">
-            <img class="composer-avatar" id="composerAvatar" alt="我的头像">
-            <div class="editor-wrap" id="editorWrap">
-              <textarea id="commentInput" rows="1" maxlength="120" placeholder="说点什么，和大家聊聊…" aria-label="评论内容"></textarea>
-              <button class="emoji-trigger" id="emojiTrigger" type="button" aria-label="插入表情" aria-expanded="false" aria-controls="emojiPanel">
-                <svg class="icon"><use href="#i-smile"></use></svg>
+          <div class="action-rail" id="actionRail">
+            <div class="rail-avatar-wrap">
+              <img class="rail-avatar" id="railAvatar" alt="小满同学的头像">
+              <button class="follow-btn" id="followBtn" type="button" aria-label="关注作者" aria-pressed="false" title="关注作者">
+                <svg class="icon icon-plus"><use href="#i-plus"></use></svg>
+                <svg class="icon icon-check"><use href="#i-check"></use></svg>
               </button>
             </div>
-            <button class="send-btn is-disabled" id="sendBtn" type="button" aria-label="发送评论" aria-disabled="true">
-              <svg class="icon"><use href="#i-send"></use></svg>
-              <span id="sendLabel">发送</span>
+            <button class="rail-btn" id="videoLikeBtn" type="button" aria-label="点赞视频" aria-pressed="false">
+              <span class="rail-icon-wrap"><svg class="icon"><use href="#i-heart"></use></svg></span>
+              <span class="rail-count" id="videoLikeCount">2.8万</span>
+            </button>
+            <button class="rail-btn" id="railCommentBtn" type="button" aria-label="打开评论输入框">
+              <span class="rail-icon-wrap"><svg class="icon"><use href="#i-comment"></use></svg></span>
+              <span class="rail-count" id="railCommentCount">14</span>
+            </button>
+            <button class="rail-btn" data-rail="fav" id="videoFavBtn" type="button" aria-label="收藏视频" aria-pressed="false">
+              <span class="rail-icon-wrap"><svg class="icon"><use href="#i-star"></use></svg></span>
+              <span class="rail-count" id="videoFavCount">6421</span>
+            </button>
+            <button class="rail-btn" data-rail="share" id="videoShareBtn" type="button" aria-label="分享视频">
+              <span class="rail-icon-wrap"><svg class="icon"><use href="#i-share"></use></svg></span>
+              <span class="rail-count">分享</span>
             </button>
           </div>
 
-          <div class="composer-foot">
-            <span class="composer-tip"><kbd>Enter</kbd> 发送 · <kbd>Shift</kbd> + <kbd>Enter</kbd> 换行</span>
-            <span class="char-count" id="charCount">0/120</span>
-          </div>
-        </footer>
-      </section>
-    </main>
+          <div class="burst-layer" id="heartLayer" aria-hidden="true"></div>
+
+          <!-- 评论抽屉 -->
+          <section class="comment-sheet" id="commentSheet" aria-label="评论区">
+            <div class="sheet-progress" aria-hidden="true"><span id="videoProgress"></span></div>
+            <button class="sheet-handle" id="sheetToggle" type="button" aria-label="收起评论面板" aria-expanded="true" title="收起评论面板">
+              <span class="sheet-grip"></span>
+              <svg class="icon"><use href="#i-chevron"></use></svg>
+            </button>
+
+            <header class="panel-head">
+              <div class="head-titles">
+                <div class="title-line">
+                  <h1>评论</h1>
+                  <span class="title-count" id="totalCount">0</span>
+                </div>
+                <p class="head-sub" id="headSub">正在加载评论…</p>
+              </div>
+              <button class="show-all-btn" id="showAllBtn" type="button" aria-pressed="false">
+                <svg class="icon"><use href="#i-list"></use></svg>
+                <span id="showAllLabel">显示所有评论</span>
+              </button>
+            </header>
+
+            <div class="search-row">
+              <label class="search-box" id="searchBox" for="searchInput">
+                <svg class="icon"><use href="#i-search"></use></svg>
+                <input id="searchInput" type="search" placeholder="搜索评论、用户…" autocomplete="off" spellcheck="false" aria-label="搜索评论或用户">
+                <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索" hidden>
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                </button>
+                <kbd class="search-kbd" aria-hidden="true">/</kbd>
+              </label>
+            </div>
+
+            <div class="list-toolbar">
+              <div class="sort-tabs" role="group" aria-label="评论排序">
+                <button class="sort-tab is-active" type="button" aria-pressed="true" data-sort="hot">最热</button>
+                <button class="sort-tab" type="button" aria-pressed="false" data-sort="new">最新</button>
+              </div>
+              <span class="result-hint" id="resultHint" aria-live="polite"></span>
+            </div>
+
+            <div class="comment-scroll" id="commentScroll">
+              <div class="comment-list" id="commentList"></div>
+            </div>
+
+            <footer class="composer" id="composer">
+              <div class="reply-banner" id="replyBanner" hidden>
+                <span class="reply-banner-text">正在回复 <strong id="replyTargetName"></strong></span>
+                <button class="icon-btn" id="cancelReplyBtn" type="button" aria-label="取消回复">
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                </button>
+              </div>
+
+              <div class="sticker-preview" id="stickerPreview" hidden>
+                <img id="stickerPreviewImg" alt="">
+                <span class="sticker-preview-label">已添加贴纸</span>
+                <strong id="stickerPreviewName"></strong>
+                <button class="icon-btn" id="removeStickerBtn" type="button" aria-label="移除贴纸">
+                  <svg class="icon"><use href="#i-x"></use></svg>
+                </button>
+              </div>
+
+              <div class="emoji-panel" id="emojiPanel" hidden aria-label="选择表情"></div>
+              <div class="sticker-panel" id="stickerPanel" hidden aria-label="选择贴纸配图"></div>
+
+              <div class="composer-main">
+                <img class="composer-avatar" id="composerAvatar" alt="我的头像">
+                <div class="editor-wrap" id="editorWrap">
+                  <textarea id="commentInput" rows="1" maxlength="120" placeholder="说点什么，和大家聊聊…" aria-label="评论内容"></textarea>
+                  <button class="tool-btn" id="emojiTrigger" type="button" aria-label="插入表情" aria-expanded="false" aria-controls="emojiPanel">
+                    <svg class="icon"><use href="#i-smile"></use></svg>
+                  </button>
+                  <button class="tool-btn" id="stickerTrigger" type="button" aria-label="添加贴纸配图" aria-expanded="false" aria-controls="stickerPanel">
+                    <svg class="icon"><use href="#i-image"></use></svg>
+                  </button>
+                </div>
+                <button class="send-btn is-disabled" id="sendBtn" type="button" aria-label="发送评论" aria-disabled="true">
+                  <svg class="icon"><use href="#i-send"></use></svg>
+                  <span id="sendLabel">发送</span>
+                </button>
+              </div>
+
+              <div class="composer-foot">
+                <span class="composer-tip"><kbd>Enter</kbd> 发送 · <kbd>Shift</kbd> + <kbd>Enter</kbd> 换行</span>
+                <span class="char-count" id="charCount">0/120</span>
+              </div>
+            </footer>
+          </section>
+        </div>
+        <div class="phone-island" aria-hidden="true"></div>
+      </div>
+    </section>
   </div>
 
   <!-- 删除确认弹窗 -->
@@ -357,7 +415,7 @@
       <h2 id="modalTitle">删除这条评论？</h2>
       <p id="modalDesc">删除后无法恢复。</p>
       <div class="modal-actions">
-        <button class="btn-ghost" id="modalCancel" type="button">取消</button>
+        <button class="btn-ghost" id="modalCancel" type="button">再想想</button>
         <button class="btn-danger" id="modalConfirm" type="button">
           <svg class="icon"><use href="#i-trash"></use></svg>
           <span>确认删除</span>
